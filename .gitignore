@@ -1,0 +1,9 @@
+.vscode/
+**/__pycache__/
+
+outdated/
+report/
+res/vec_text/*
+text2vec_model/*
+
+!**/.placeholder

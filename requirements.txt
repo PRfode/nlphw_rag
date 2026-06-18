@@ -1,0 +1,7 @@
+# python==3.10.12
+
+# torch==2.5.1
+# torchvision==0.20.1
+# torchaudio==2.5.1
+openai==2.40.0
+"transformers[torch]"
